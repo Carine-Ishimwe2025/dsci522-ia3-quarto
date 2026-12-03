@@ -1,5 +1,7 @@
 ## DSCI 522 individual assignment: reproducible reports with Quarto (R)
 
+**Rendered report:** [Historical Horse Population in Canada](https://carine-ishimwe2025.github.io/dsci522-ia3-quarto/)
+
 This is the template repository
 for the individual assignment on Quarto reproducible reports
 in DSCI 522 (Data Science Workflows).
